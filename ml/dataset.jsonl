@@ -1,0 +1,599 @@
+{"text": "အတွေ့အကြုံ", "label": "unknown"}
+{"text": "5. မိခင်နာမည်", "label": "mother_name_mm"}
+{"text": "Preferred Date", "label": "unknown"}
+{"text": "4. လက်ရှိရာထူး (မဖြစ်မနေဖြည့်ရန်)", "label": "position"}
+{"text": "Phone", "label": "phone"}
+{"text": "6. Contact Phone", "label": "phone"}
+{"text": "6. G-mail *", "label": "email"}
+{"text": "7. Mobile (Required)", "label": "phone"}
+{"text": "နာမည် (မြန်မာစာဖြင့်)", "label": "full_name_mm"}
+{"text": "9. Father Name (in English) (Please fill accurately)", "label": "father_name_en"}
+{"text": "2. Institution *", "label": "organization"}
+{"text": "2. How did you hear about us? *", "label": "unknown"}
+{"text": "အဖအမည်", "label": "father_name_mm"}
+{"text": "Staff ID", "label": "nrc_id"}
+{"text": "Mobile Number", "label": "phone"}
+{"text": "2. မိခင်အမည် (အင်္ဂလိပ်လို) *", "label": "mother_name_en"}
+{"text": "Fathers Name", "label": "father_name_en"}
+{"text": "Supervisor Name", "label": "unknown"}
+{"text": "Team", "label": "organization"}
+{"text": "8. State / Region (မဖြစ်မနေဖြည့်ရန်)", "label": "address"}
+{"text": "Company / Organization (အဖွဲ့အစည်း)", "label": "organization"}
+{"text": "Rate our service", "label": "unknown"}
+{"text": "Birth Date", "label": "dob"}
+{"text": "ပါဝင်သူအမည်", "label": "full_name_mm"}
+{"text": "6. Dept *", "label": "organization"}
+{"text": "1. NRC *", "label": "nrc_id"}
+{"text": "တာဝန်", "label": "position"}
+{"text": "Why do you want to join?", "label": "unknown"}
+{"text": "အဖအမည် (အပြည့်အစုံ)", "label": "father_name_mm"}
+{"text": "3. အမည်အပြည့်အစုံ (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_mm"}
+{"text": "5. မှတ်ပုံတင် (Please fill accurately)", "label": "nrc_id"}
+{"text": "အမိအမည်", "label": "mother_name_mm"}
+{"text": "8. ID No. (မဖြစ်မနေဖြည့်ရန်)", "label": "nrc_id"}
+{"text": "ကျား၊မ", "label": "gender"}
+{"text": "Employee Name", "label": "full_name_en"}
+{"text": "7. ကုမ္ပဏီအမည် *", "label": "organization"}
+{"text": "9. School (Please fill accurately)", "label": "organization"}
+{"text": "7. အလုပ်အကိုင် (Occupation) *", "label": "position"}
+{"text": "3. NRC No. (မဖြစ်မနေဖြည့်ရန်)", "label": "nrc_id"}
+{"text": "2. Full Name (in English) *", "label": "full_name_en"}
+{"text": "Confirmation", "label": "unknown"}
+{"text": "Organization", "label": "organization"}
+{"text": "အီးမေးလ်လိပ်စာ", "label": "email"}
+{"text": "Active Phone Number", "label": "phone"}
+{"text": "Institution", "label": "organization"}
+{"text": "အမည် (ခေါင်းစဉ်မပါ)", "label": "full_name_mm"}
+{"text": "2. အဖေနာမည် (Required)", "label": "father_name_mm"}
+{"text": "Preferred Time Slot", "label": "unknown"}
+{"text": "မှတ်ပုံတင်", "label": "nrc_id"}
+{"text": "1. မေးမြန်းလိုသည်များ (မဖြစ်မနေဖြည့်ရန်)", "label": "unknown"}
+{"text": "4. Residential Address (Please fill accurately)", "label": "address"}
+{"text": "Birthdate", "label": "dob"}
+{"text": "5. Department", "label": "organization"}
+{"text": "ကျား (သို့) မ", "label": "gender"}
+{"text": "သင့်အကြံပြုချက်", "label": "unknown"}
+{"text": "6. နေထိုင်ရာမြို့နယ်", "label": "address"}
+{"text": "လက်ရှိအသက်", "label": "age"}
+{"text": "8. Mother's Name (English) (မဖြစ်မနေဖြည့်ရန်)", "label": "mother_name_en"}
+{"text": "6. နာမည် (မြန်မာလို)", "label": "full_name_mm"}
+{"text": "2. မန်နေဂျာအမည် (မဖြစ်မနေဖြည့်ရန်)", "label": "unknown"}
+{"text": "နိုင်ငံသားစိစစ်ရေးကတ်", "label": "nrc_id"}
+{"text": "9. အဖေအမည် (ဦးမထည့်ပါနဲ့) (Please fill accurately)", "label": "father_name_mm"}
+{"text": "မွေးနေ့", "label": "dob"}
+{"text": "8. Date of Birth (မွေးသက္ကရာဇ်) (Required)", "label": "dob"}
+{"text": "6. အမေအမည် (ဒေါ်မထည့်ပါနဲ့) *", "label": "mother_name_mm"}
+{"text": "Tell us about yourself", "label": "unknown"}
+{"text": "2. ကျောင်းသားအမည် *", "label": "full_name_mm"}
+{"text": "Gmail လိပ်စာ", "label": "email"}
+{"text": "9. Location (Please fill accurately)", "label": "address"}
+{"text": "Rank", "label": "position"}
+{"text": "Mother Full Name", "label": "mother_name_en"}
+{"text": "4. NRC Number (နိုင်ငံသားစိစစ်ရေးကတ်) (Required)", "label": "nrc_id"}
+{"text": "1. Age *", "label": "age"}
+{"text": "လက်ရှိရာထူး", "label": "position"}
+{"text": "Mother Name (in English)", "label": "mother_name_en"}
+{"text": "Emergency Phone Number", "label": "unknown"}
+{"text": "5. အဖေ၏နာမည် (Please fill accurately)", "label": "father_name_mm"}
+{"text": "4. Designation (Please fill accurately)", "label": "position"}
+{"text": "8. University (မဖြစ်မနေဖြည့်ရန်)", "label": "organization"}
+{"text": "Phone Number", "label": "phone"}
+{"text": "အမေအမည်", "label": "mother_name_mm"}
+{"text": "8. Trainee Name (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_en"}
+{"text": "Designation", "label": "position"}
+{"text": "3. မွေးသက္ကရာဇ် (Required)", "label": "dob"}
+{"text": "ကျောင်းသားကတ်နံပါတ်", "label": "nrc_id"}
+{"text": "Participant Name", "label": "full_name_en"}
+{"text": "1. Employee ID", "label": "nrc_id"}
+{"text": "Residential Address", "label": "address"}
+{"text": "1. Email *", "label": "email"}
+{"text": "State / Region", "label": "address"}
+{"text": "5. Ph No", "label": "phone"}
+{"text": "4. NRC (မှတ်ပုံတင်နံပါတ်) (မဖြစ်မနေဖြည့်ရန်)", "label": "nrc_id"}
+{"text": "သင်၏အမည်", "label": "full_name_mm"}
+{"text": "8. မိခင်၏အမည် (မဖြစ်မနေဖြည့်ရန်)", "label": "mother_name_mm"}
+{"text": "2. E-mail (Required)", "label": "email"}
+{"text": "5. National ID", "label": "nrc_id"}
+{"text": "9. Rank (Please fill accurately)", "label": "position"}
+{"text": "ဆက်သွယ်ရန်ဖုန်းနံပါတ်", "label": "phone"}
+{"text": "Home Address", "label": "address"}
+{"text": "6. Remarks *", "label": "unknown"}
+{"text": "Personal Email", "label": "email"}
+{"text": "Father Name (in English)", "label": "father_name_en"}
+{"text": "2. Phone Number (Required)", "label": "phone"}
+{"text": "Gender", "label": "gender"}
+{"text": "မိခင်အမည်", "label": "mother_name_mm"}
+{"text": "Location", "label": "address"}
+{"text": "Full Name (Burmese)", "label": "full_name_mm"}
+{"text": "9. အရေးပေါ်ဆက်သွယ်ရန်ဖုန်းနံပါတ် *", "label": "unknown"}
+{"text": "Emergency Contact Person", "label": "unknown"}
+{"text": "1. Date of Birth *", "label": "dob"}
+{"text": "2. Role (Required)", "label": "position"}
+{"text": "ID No.", "label": "nrc_id"}
+{"text": "3. Email Address (မဖြစ်မနေဖြည့်ရန်)", "label": "email"}
+{"text": "Father's Name (English)", "label": "father_name_en"}
+{"text": "ကျောင်းသားအမည်", "label": "full_name_mm"}
+{"text": "Name in English", "label": "full_name_en"}
+{"text": "Suggestions", "label": "unknown"}
+{"text": "1. ဖုန်းနံပါတ် (Please fill accurately)", "label": "phone"}
+{"text": "Trainee Name", "label": "full_name_en"}
+{"text": "6. ကျား / မ *", "label": "gender"}
+{"text": "အမည် (English)", "label": "full_name_en"}
+{"text": "1. ဖခင်အမည် (မြန်မာလို)", "label": "father_name_mm"}
+{"text": "3. Fathers Name (မဖြစ်မနေဖြည့်ရန်)", "label": "father_name_en"}
+{"text": "အမည် (Unicode)", "label": "full_name_mm"}
+{"text": "အဘအမည်", "label": "father_name_mm"}
+{"text": "1. Company *", "label": "organization"}
+{"text": "5. Faculty (Please fill accurately)", "label": "organization"}
+{"text": "ဖခင်နာမည်", "label": "father_name_mm"}
+{"text": "အဖေနာမည်", "label": "father_name_mm"}
+{"text": "4. ဆက်သွယ်ရန်ဖုန်းနံပါတ် (Required)", "label": "phone"}
+{"text": "အဖွဲ့အစည်း", "label": "organization"}
+{"text": "3. အလုပ်အကိုင် (Required)", "label": "position"}
+{"text": "5. ကျား/မ", "label": "gender"}
+{"text": "Born Date", "label": "dob"}
+{"text": "အဖွဲ့အစည်းအမည်", "label": "organization"}
+{"text": "College", "label": "organization"}
+{"text": "မြို့နယ်", "label": "address"}
+{"text": "Mom Name", "label": "mother_name_en"}
+{"text": "2. ကျား/မ (Gender) *", "label": "gender"}
+{"text": "Email Address", "label": "email"}
+{"text": "8. Full Name (Eng) *", "label": "full_name_en"}
+{"text": "Current Address", "label": "address"}
+{"text": "1. လိပ်စာ", "label": "address"}
+{"text": "1. အမေအမည် *", "label": "mother_name_mm"}
+{"text": "NRC Number", "label": "nrc_id"}
+{"text": "7. Township (Required)", "label": "address"}
+{"text": "6. Rate our service", "label": "unknown"}
+{"text": "သင်၏နာမည်", "label": "full_name_mm"}
+{"text": "9. Mobile No. (Please fill accurately)", "label": "phone"}
+{"text": "4. Suggestions (Please fill accurately)", "label": "unknown"}
+{"text": "မိခင်၏အမည်", "label": "mother_name_mm"}
+{"text": "6. မွေးသက္ကရာဇ် (ရက်/လ/နှစ်)", "label": "dob"}
+{"text": "သဘောတူပါသလား", "label": "unknown"}
+{"text": "2. Father Name (Required)", "label": "father_name_en"}
+{"text": "5. အမည် (အင်္ဂလိပ်စာလုံးဖြင့်) (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_en"}
+{"text": "အမေအမည် (ဒေါ်မထည့်ပါနဲ့)", "label": "mother_name_mm"}
+{"text": "နာမည်အပြည့်အစုံ", "label": "full_name_mm"}
+{"text": "Gmail", "label": "email"}
+{"text": "Mother Name", "label": "mother_name_en"}
+{"text": "8. Work Email (မဖြစ်မနေဖြည့်ရန်)", "label": "email"}
+{"text": "ဌာန", "label": "organization"}
+{"text": "တက်ရောက်မည့်သူအမည်", "label": "full_name_mm"}
+{"text": "Your Date of Birth", "label": "dob"}
+{"text": "5. နာမည်(ဦး၊ဒေါ်၊ကို၊မ) မထည့်ပါနဲ့", "label": "full_name_mm"}
+{"text": "Experience Level", "label": "unknown"}
+{"text": "Title / Position", "label": "position"}
+{"text": "3. Telephone (Required)", "label": "phone"}
+{"text": "1. ကျောင်းသားကတ်နံပါတ် (Please fill accurately)", "label": "nrc_id"}
+{"text": "ကုမ္ပဏီအမည်", "label": "organization"}
+{"text": "8. Tell us about yourself (မဖြစ်မနေဖြည့်ရန်)", "label": "unknown"}
+{"text": "2. နေရပ်လိပ်စာ *", "label": "address"}
+{"text": "Father Full Name", "label": "father_name_en"}
+{"text": "4. လုပ်ငန်းခွင် (Required)", "label": "organization"}
+{"text": "မိခင်နာမည်", "label": "mother_name_mm"}
+{"text": "2. အဖအမည် (အပြည့်အစုံ) *", "label": "father_name_mm"}
+{"text": "9. အီးမေးလ် (Email) (မဖြစ်မနေဖြည့်ရန်)", "label": "email"}
+{"text": "1. College", "label": "organization"}
+{"text": "4. Confirmation (မဖြစ်မနေဖြည့်ရန်)", "label": "unknown"}
+{"text": "Address", "label": "address"}
+{"text": "မိခင်အမည် (အင်္ဂလိပ်လို)", "label": "mother_name_en"}
+{"text": "1. Name (English)", "label": "full_name_en"}
+{"text": "First and Last Name", "label": "full_name_en"}
+{"text": "1. အဖွဲ့အစည်းအမည် (Please fill accurately)", "label": "organization"}
+{"text": "8. အဘနာမည် (မဖြစ်မနေဖြည့်ရန်)", "label": "father_name_mm"}
+{"text": "Student ID", "label": "nrc_id"}
+{"text": "Overall Satisfaction", "label": "unknown"}
+{"text": "1. Official Email", "label": "email"}
+{"text": "6. Father's Full Name *", "label": "father_name_en"}
+{"text": "9. ကျား (သို့) မ (Please fill accurately)", "label": "gender"}
+{"text": "2. အဆင်ပြေမည့်အချိန် (Please fill accurately)", "label": "unknown"}
+{"text": "ဖြည့်စွက်ချက်", "label": "unknown"}
+{"text": "6. ဖုန်းနံပါတ် (09...) (Please fill accurately)", "label": "phone"}
+{"text": "NRC (မှတ်ပုံတင်နံပါတ်)", "label": "nrc_id"}
+{"text": "9. အဖွဲ့အစည်း (မဖြစ်မနေဖြည့်ရန်)", "label": "organization"}
+{"text": "6. Student Name *", "label": "full_name_en"}
+{"text": "5. Permanent Address", "label": "address"}
+{"text": "လိင်", "label": "gender"}
+{"text": "Male / Female", "label": "gender"}
+{"text": "3. Name in English (Required)", "label": "full_name_en"}
+{"text": "7. Employee Name (Required)", "label": "full_name_en"}
+{"text": "Company Name", "label": "organization"}
+{"text": "3. အဖေနာမည် (English) (Required)", "label": "father_name_en"}
+{"text": "7. Phone (ဖုန်းနံပါတ်)", "label": "phone"}
+{"text": "Tel", "label": "phone"}
+{"text": "Name of Mother", "label": "mother_name_en"}
+{"text": "Remarks", "label": "unknown"}
+{"text": "Name as per NRC (English)", "label": "full_name_en"}
+{"text": "8. အမည် (Unicode) (Required)", "label": "full_name_mm"}
+{"text": "3. အမိအမည် (မဖြစ်မနေဖြည့်ရန်)", "label": "mother_name_mm"}
+{"text": "9. Name as per NRC (English) (Required)", "label": "full_name_en"}
+{"text": "အဖေ၏နာမည်", "label": "father_name_mm"}
+{"text": "2. လက်ကိုင်ဖုန်း", "label": "phone"}
+{"text": "8. သင်၏နာမည် (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_mm"}
+{"text": "2. နာမည် (အင်္ဂလိပ်လို)", "label": "full_name_en"}
+{"text": "မျှော်လင့်ချက်များ", "label": "unknown"}
+{"text": "မိခင်အမည် (မြန်မာလို)", "label": "mother_name_mm"}
+{"text": "5. Birth Date", "label": "dob"}
+{"text": "7. နိုင်ငံသားစိစစ်ရေးကတ် *", "label": "nrc_id"}
+{"text": "2. Student ID *", "label": "nrc_id"}
+{"text": "မှတ်ပုံတင်နံပါတ်", "label": "nrc_id"}
+{"text": "Full Name (Capital Letters)", "label": "full_name_en"}
+{"text": "Occupation", "label": "position"}
+{"text": "ဝန်ထမ်းအမည်", "label": "full_name_mm"}
+{"text": "7. အဘအမည် (Required)", "label": "father_name_mm"}
+{"text": "6. Ph No. *", "label": "phone"}
+{"text": "Mother's Name (English)", "label": "mother_name_en"}
+{"text": "Full Name", "label": "full_name_en"}
+{"text": "Gmail Address", "label": "email"}
+{"text": "Any questions?", "label": "unknown"}
+{"text": "3. NRC / ID *", "label": "nrc_id"}
+{"text": "Mother's Name", "label": "mother_name_en"}
+{"text": "3. ဝန်ထမ်းအမည် (Required)", "label": "full_name_mm"}
+{"text": "အမေနာမည်", "label": "mother_name_mm"}
+{"text": "6. ဖခင်နာမည် *", "label": "father_name_mm"}
+{"text": "8. Mobile Number (မဖြစ်မနေဖြည့်ရန်)", "label": "phone"}
+{"text": "Department", "label": "organization"}
+{"text": "Dept", "label": "organization"}
+{"text": "သင်တန်းသားအမည်", "label": "full_name_mm"}
+{"text": "Manager Name", "label": "unknown"}
+{"text": "နာမည်(ဦး၊ဒေါ်၊ကို၊မ) မထည့်ပါနဲ့", "label": "full_name_mm"}
+{"text": "Date of Birth (DD/MM/YYYY)", "label": "dob"}
+{"text": "9. Candidate Name (Please fill accurately)", "label": "full_name_en"}
+{"text": "မေးမြန်းလိုသည်များ", "label": "unknown"}
+{"text": "7. အရေးပေါ်ဖုန်းနံပါတ် (Please fill accurately)", "label": "unknown"}
+{"text": "Do you agree to the terms?", "label": "unknown"}
+{"text": "8. Registered Name (Required)", "label": "full_name_en"}
+{"text": "မေးလ်", "label": "email"}
+{"text": "1. အဖေအမည် *", "label": "father_name_mm"}
+{"text": "2. တက္ကသိုလ်", "label": "organization"}
+{"text": "5. ဖခင်အမည်", "label": "father_name_mm"}
+{"text": "Name (English)", "label": "full_name_en"}
+{"text": "Email Address (အီးမေးလ်)", "label": "email"}
+{"text": "အဖေအမည် (ဦးမထည့်ပါနဲ့)", "label": "father_name_mm"}
+{"text": "Township (မြို့နယ်)", "label": "address"}
+{"text": "5. Company / Organization (အဖွဲ့အစည်း) (မဖြစ်မနေဖြည့်ရန်)", "label": "organization"}
+{"text": "Your Name", "label": "full_name_en"}
+{"text": "1. Name (English Only) (Please fill accurately)", "label": "full_name_en"}
+{"text": "Official Email", "label": "email"}
+{"text": "1. Feedback *", "label": "unknown"}
+{"text": "4. ဖခင်၏အမည် (မဖြစ်မနေဖြည့်ရန်)", "label": "father_name_mm"}
+{"text": "4. မွေးနေ့ (မဖြစ်မနေဖြည့်ရန်)", "label": "dob"}
+{"text": "Phone No", "label": "phone"}
+{"text": "အသက်", "label": "age"}
+{"text": "University", "label": "organization"}
+{"text": "NRC", "label": "nrc_id"}
+{"text": "4. Manager Name (Required)", "label": "unknown"}
+{"text": "3. အဖအမည် (မဖြစ်မနေဖြည့်ရန်)", "label": "father_name_mm"}
+{"text": "3. Mothers Name (မဖြစ်မနေဖြည့်ရန်)", "label": "mother_name_en"}
+{"text": "9. Personal Email (Please fill accurately)", "label": "email"}
+{"text": "7. Why do you want to join? (Required)", "label": "unknown"}
+{"text": "6. အီးမေးလ်လိပ်စာ", "label": "email"}
+{"text": "Full Name (in English)", "label": "full_name_en"}
+{"text": "Age (အသက်)", "label": "age"}
+{"text": "Current Position", "label": "position"}
+{"text": "DOB", "label": "dob"}
+{"text": "Father's Name (No U)", "label": "father_name_en"}
+{"text": "2. Emergency Phone Number", "label": "unknown"}
+{"text": "School", "label": "organization"}
+{"text": "5. မျှော်လင့်ချက်များ (Required)", "label": "unknown"}
+{"text": "3. နာမည် (English လိုရေးပါ) *", "label": "full_name_en"}
+{"text": "Permanent Address", "label": "address"}
+{"text": "နေရပ်လိပ်စာ", "label": "address"}
+{"text": "Role", "label": "position"}
+{"text": "Employer", "label": "organization"}
+{"text": "4. Mail (Please fill accurately)", "label": "email"}
+{"text": "ဖုန်းနံပါတ် (09...)", "label": "phone"}
+{"text": "6. မှတ်ပုံတင်နံပါတ်", "label": "nrc_id"}
+{"text": "2. NRC No (Required)", "label": "nrc_id"}
+{"text": "Mothers Name", "label": "mother_name_en"}
+{"text": "3. DOB (မဖြစ်မနေဖြည့်ရန်)", "label": "dob"}
+{"text": "5. အီးမေးလ် (Please fill accurately)", "label": "email"}
+{"text": "7. Team (Required)", "label": "organization"}
+{"text": "5. Father Full Name", "label": "father_name_en"}
+{"text": "3. အဘအမည် (ဦး မထည့်ရ) (Required)", "label": "father_name_mm"}
+{"text": "4. D.O.B (Please fill accurately)", "label": "dob"}
+{"text": "4. ကိုယ်ပိုင်အမည် (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_mm"}
+{"text": "8. Contact No. (ဆက်သွယ်ရန်ဖုန်း) *", "label": "phone"}
+{"text": "1. Preferred Date", "label": "unknown"}
+{"text": "မှတ်ပုံတင်အမှတ်", "label": "nrc_id"}
+{"text": "4. လက်ရှိနေရပ်လိပ်စာ (မဖြစ်မနေဖြည့်ရန်)", "label": "address"}
+{"text": "1. Position *", "label": "position"}
+{"text": "Gender (ကျား/မ)", "label": "gender"}
+{"text": "1. Phone *", "label": "phone"}
+{"text": "Position", "label": "position"}
+{"text": "အမေ၏နာမည်", "label": "mother_name_mm"}
+{"text": "1. Gender (ကျား/မ)", "label": "gender"}
+{"text": "6. ဌာန / Department (Please fill accurately)", "label": "organization"}
+{"text": "4. Phone No. (Please fill accurately)", "label": "phone"}
+{"text": "5. မွေးနေ့သက္ကရာဇ် (Please fill accurately)", "label": "dob"}
+{"text": "Phone (ဖုန်းနံပါတ်)", "label": "phone"}
+{"text": "မွေးသက္ကရာဇ် (ရက်/လ/နှစ်)", "label": "dob"}
+{"text": "1. Date of Birth (M/d/yyyy)", "label": "dob"}
+{"text": "7. အမည် (မြန်မာလိုရေးပါ) *", "label": "full_name_mm"}
+{"text": "Age (Years)", "label": "age"}
+{"text": "6. နာမည် (Eng) (Please fill accurately)", "label": "full_name_en"}
+{"text": "4. Applicant Name (Please fill accurately)", "label": "full_name_en"}
+{"text": "မွေးနေ့သက္ကရာဇ်", "label": "dob"}
+{"text": "မန်နေဂျာအမည်", "label": "unknown"}
+{"text": "8. Your Date of Birth (မဖြစ်မနေဖြည့်ရန်)", "label": "dob"}
+{"text": "အလုပ်အကိုင် (Occupation)", "label": "position"}
+{"text": "Contact Phone", "label": "phone"}
+{"text": "နာမည် (အင်္ဂလိပ်လို)", "label": "full_name_en"}
+{"text": "3. Organization (မဖြစ်မနေဖြည့်ရန်)", "label": "organization"}
+{"text": "လက်ကိုင်ဖုန်း", "label": "phone"}
+{"text": "မွေးနေ့ (DOB)", "label": "dob"}
+{"text": "2. ပါဝင်သူအမည်", "label": "full_name_mm"}
+{"text": "ကုမ္ပဏီ", "label": "organization"}
+{"text": "3. လိပ်စာအပြည့်အစုံ (Required)", "label": "address"}
+{"text": "7. Phone Number (09xxxxxxxxx) *", "label": "phone"}
+{"text": "6. Current Position *", "label": "position"}
+{"text": "7. Title / Position (Required)", "label": "position"}
+{"text": "Name (Myanmar)", "label": "full_name_mm"}
+{"text": "8. Experience Level (Required)", "label": "unknown"}
+{"text": "1. နာမည် *", "label": "full_name_mm"}
+{"text": "8. အသက် (နှစ်) (မဖြစ်မနေဖြည့်ရန်)", "label": "age"}
+{"text": "Ph No", "label": "phone"}
+{"text": "7. Legal Name *", "label": "full_name_en"}
+{"text": "Full Name (Eng)", "label": "full_name_en"}
+{"text": "NRC Number (နိုင်ငံသားစိစစ်ရေးကတ်)", "label": "nrc_id"}
+{"text": "2. Date Of Birth (Required)", "label": "dob"}
+{"text": "3. သဘောတူပါသလား", "label": "unknown"}
+{"text": "အလုပ်အကိုင်", "label": "position"}
+{"text": "Mobile", "label": "phone"}
+{"text": "8. လိင် (မဖြစ်မနေဖြည့်ရန်)", "label": "gender"}
+{"text": "2. အမေနာမည် (Required)", "label": "mother_name_mm"}
+{"text": "5. သင့်အကြံပြုချက် (မဖြစ်မနေဖြည့်ရန်)", "label": "unknown"}
+{"text": "Company", "label": "organization"}
+{"text": "7. အမည် (EN)", "label": "full_name_en"}
+{"text": "အမည် (EN)", "label": "full_name_en"}
+{"text": "4. အမည် (ခေါင်းစဉ်မပါ) (Required)", "label": "full_name_mm"}
+{"text": "Ph No.", "label": "phone"}
+{"text": "ကျား / မ", "label": "gender"}
+{"text": "အဖေနာမည် (English)", "label": "father_name_en"}
+{"text": "Viber ဖုန်းနံပါတ်", "label": "phone"}
+{"text": "4. NRC Number (Please fill accurately)", "label": "nrc_id"}
+{"text": "NRC No.", "label": "nrc_id"}
+{"text": "Address (နေရပ်လိပ်စာ)", "label": "address"}
+{"text": "7. မှတ်ချက်", "label": "unknown"}
+{"text": "4. Name of Father (Please fill accurately)", "label": "father_name_en"}
+{"text": "4. Organization Name (Please fill accurately)", "label": "organization"}
+{"text": "6. Birthdate *", "label": "dob"}
+{"text": "အရေးပေါ်ဆက်သွယ်ရန်ဖုန်းနံပါတ်", "label": "unknown"}
+{"text": "1. Father's Name (No U)", "label": "father_name_en"}
+{"text": "7. Gmail Address (Required)", "label": "email"}
+{"text": "4. Age (Years) (Please fill accurately)", "label": "age"}
+{"text": "7. Mom Name (Required)", "label": "mother_name_en"}
+{"text": "Candidate Name", "label": "full_name_en"}
+{"text": "Name (without U/Daw/Ko/Ma)", "label": "full_name_en"}
+{"text": "6. အသက် *", "label": "age"}
+{"text": "အရေးပေါ်ဆက်သွယ်ရန်သူ", "label": "unknown"}
+{"text": "9. Township (မြို့နယ်) (မဖြစ်မနေဖြည့်ရန်)", "label": "address"}
+{"text": "7. မွေးနေ့ (DOB) *", "label": "dob"}
+{"text": "Name (English Only)", "label": "full_name_en"}
+{"text": "2. Full Name (Required)", "label": "full_name_en"}
+{"text": "City", "label": "address"}
+{"text": "7. လက်ရှိအသက် (Required)", "label": "age"}
+{"text": "8. Father's Name (English) (မဖြစ်မနေဖြည့်ရန်)", "label": "father_name_en"}
+{"text": "1. ရာထူး", "label": "position"}
+{"text": "7. ID Number (Required)", "label": "nrc_id"}
+{"text": "Student Name", "label": "full_name_en"}
+{"text": "9. Mother Name (in English) (Please fill accurately)", "label": "mother_name_en"}
+{"text": "လက်ရှိတာဝန်", "label": "position"}
+{"text": "7. Dad Name (Required)", "label": "father_name_en"}
+{"text": "လိပ်စာအပြည့်အစုံ", "label": "address"}
+{"text": "4. နာမည်အပြည့်အစုံ (Please fill accurately)", "label": "full_name_mm"}
+{"text": "8. Active Phone Number (Required)", "label": "phone"}
+{"text": "Work Email", "label": "email"}
+{"text": "Additional Comments", "label": "unknown"}
+{"text": "6. ကုမ္ပဏီ", "label": "organization"}
+{"text": "2. Comments (Required)", "label": "unknown"}
+{"text": "Birthday", "label": "dob"}
+{"text": "Township", "label": "address"}
+{"text": "အကြံပြုချက်များ", "label": "unknown"}
+{"text": "Age", "label": "age"}
+{"text": "Father's Name", "label": "father_name_en"}
+{"text": "မွေးသက္ကရာဇ်", "label": "dob"}
+{"text": "9. Preferred Time Slot (Please fill accurately)", "label": "unknown"}
+{"text": "3. Home Address (မဖြစ်မနေဖြည့်ရန်)", "label": "address"}
+{"text": "Faculty", "label": "organization"}
+{"text": "Name of Father", "label": "father_name_en"}
+{"text": "ရာထူး / Position", "label": "position"}
+{"text": "Identity Card Number", "label": "nrc_id"}
+{"text": "2. တာဝန် *", "label": "position"}
+{"text": "4. အဖနာမည် (Please fill accurately)", "label": "father_name_mm"}
+{"text": "အမည် (မြန်မာလိုရေးပါ)", "label": "full_name_mm"}
+{"text": "1. Emergency Contact Phone (Required)", "label": "unknown"}
+{"text": "5. Viber ဖုန်းနံပါတ် (မဖြစ်မနေဖြည့်ရန်)", "label": "phone"}
+{"text": "D.O.B", "label": "dob"}
+{"text": "6. အမည် (ဦး/ဒေါ်/ကို/မ မထည့်ရ) *", "label": "full_name_mm"}
+{"text": "အမည် (ဦး/ဒေါ်/ကို/မ မထည့်ရ)", "label": "full_name_mm"}
+{"text": "4. Male / Female (Please fill accurately)", "label": "gender"}
+{"text": "Contact Email", "label": "email"}
+{"text": "How did you hear about us?", "label": "unknown"}
+{"text": "9. Name (without U/Daw/Ko/Ma) (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_en"}
+{"text": "Contact No. (ဆက်သွယ်ရန်ဖုန်း)", "label": "phone"}
+{"text": "5. Age in Years", "label": "age"}
+{"text": "4. အမည် (English) (Required)", "label": "full_name_en"}
+{"text": "နာမည် (English လိုရေးပါ)", "label": "full_name_en"}
+{"text": "NRC No", "label": "nrc_id"}
+{"text": "2. Guardian / Father's Name *", "label": "father_name_en"}
+{"text": "6. First and Last Name", "label": "full_name_en"}
+{"text": "Guardian / Father's Name", "label": "father_name_en"}
+{"text": "1. Mother's Name *", "label": "mother_name_en"}
+{"text": "Organization Name", "label": "organization"}
+{"text": "6. City *", "label": "address"}
+{"text": "3. Job Title (မဖြစ်မနေဖြည့်ရန်)", "label": "position"}
+{"text": "5. Participant Name", "label": "full_name_en"}
+{"text": "5. Any questions?", "label": "unknown"}
+{"text": "5. Mother Full Name", "label": "mother_name_en"}
+{"text": "Employee ID", "label": "nrc_id"}
+{"text": "Name", "label": "full_name_en"}
+{"text": "နေထိုင်ရာမြို့နယ်", "label": "address"}
+{"text": "7. ကျား၊မ (Required)", "label": "gender"}
+{"text": "3. Additional Comments (မဖြစ်မနေဖြည့်ရန်)", "label": "unknown"}
+{"text": "နာမည် (မြန်မာလို)", "label": "full_name_mm"}
+{"text": "လုပ်ငန်းခွင်", "label": "organization"}
+{"text": "7. မိခင်အမည် (မြန်မာလို) (Required)", "label": "mother_name_mm"}
+{"text": "1. Address *", "label": "address"}
+{"text": "6. Full Name (Burmese) (Please fill accurately)", "label": "full_name_mm"}
+{"text": "3. Identity Card Number (Required)", "label": "nrc_id"}
+{"text": "ကျောင်းအမည်", "label": "organization"}
+{"text": "2. မှတ်ပုံတင်အမှတ်", "label": "nrc_id"}
+{"text": "3. Workplace (Required)", "label": "organization"}
+{"text": "ဖခင်၏အမည်", "label": "father_name_mm"}
+{"text": "နိုင်ငံသားစိစစ်ရေးကတ်ပြားအမှတ်", "label": "nrc_id"}
+{"text": "တက္ကသိုလ်", "label": "organization"}
+{"text": "နာမည်", "label": "full_name_mm"}
+{"text": "5. Gmail", "label": "email"}
+{"text": "1. တက်ရောက်မည့်သူအမည် (Please fill accurately)", "label": "full_name_mm"}
+{"text": "3. Your Gender (မဖြစ်မနေဖြည့်ရန်)", "label": "gender"}
+{"text": "Mail", "label": "email"}
+{"text": "လိပ်စာ", "label": "address"}
+{"text": "2. Your Age (Required)", "label": "age"}
+{"text": "3. ကျောင်းအမည် *", "label": "organization"}
+{"text": "အဆင်ပြေမည့်အချိန်", "label": "unknown"}
+{"text": "1. Name *", "label": "full_name_en"}
+{"text": "ဖုန်း", "label": "phone"}
+{"text": "7. Overall Satisfaction *", "label": "unknown"}
+{"text": "Viber Number", "label": "phone"}
+{"text": "အဘအမည် (ဦး မထည့်ရ)", "label": "father_name_mm"}
+{"text": "Comments", "label": "unknown"}
+{"text": "အမေနာမည် (English)", "label": "mother_name_en"}
+{"text": "NRC / ID", "label": "nrc_id"}
+{"text": "ကျား/မ", "label": "gender"}
+{"text": "ဖခင်အမည်", "label": "father_name_mm"}
+{"text": "1. Age (အသက်)", "label": "age"}
+{"text": "8. Address (နေရပ်လိပ်စာ) (Required)", "label": "address"}
+{"text": "ဌာန / Department", "label": "organization"}
+{"text": "Date of Birth (M/d/yyyy)", "label": "dob"}
+{"text": "အမည်အပြည့်အစုံ", "label": "full_name_mm"}
+{"text": "Current Age", "label": "age"}
+{"text": "6. ရာထူး / Position", "label": "position"}
+{"text": "3. Your Name (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_en"}
+{"text": "2. Current Address (Required)", "label": "address"}
+{"text": "8. Gmail လိပ်စာ (Required)", "label": "email"}
+{"text": "အဖေအမည်", "label": "father_name_mm"}
+{"text": "1. Emergency Contact Person (Please fill accurately)", "label": "unknown"}
+{"text": "3. ဆက်သွယ်ရန်ဖုန်း *", "label": "phone"}
+{"text": "5. လက်ရှိတာဝန် (Please fill accurately)", "label": "position"}
+{"text": "9. အမေ၏နာမည် (Please fill accurately)", "label": "mother_name_mm"}
+{"text": "1. မိခင်အမည်အပြည့်အစုံ", "label": "mother_name_mm"}
+{"text": "Feedback", "label": "unknown"}
+{"text": "9. Staff ID (Please fill accurately)", "label": "nrc_id"}
+{"text": "7. တိုင်း / ပြည်နယ် *", "label": "address"}
+{"text": "မှတ်ချက်", "label": "unknown"}
+{"text": "5. မြို့နယ် (Please fill accurately)", "label": "address"}
+{"text": "3. Do you agree to the terms? (Required)", "label": "unknown"}
+{"text": "8. နိုင်ငံသားစိစစ်ရေးကတ်ပြားအမှတ် (Required)", "label": "nrc_id"}
+{"text": "ကိုယ်ပိုင်အမည်", "label": "full_name_mm"}
+{"text": "အမည်", "label": "full_name_mm"}
+{"text": "8. ဌာန (Required)", "label": "organization"}
+{"text": "Your Full Name (No Title)", "label": "full_name_en"}
+{"text": "1. Gender *", "label": "gender"}
+{"text": "Years of Experience", "label": "unknown"}
+{"text": "E-mail", "label": "email"}
+{"text": "G-mail", "label": "email"}
+{"text": "လျှောက်ထားသူအမည်", "label": "full_name_mm"}
+{"text": "Father's Full Name", "label": "father_name_en"}
+{"text": "4. မိခင်အမည် (Please fill accurately)", "label": "mother_name_mm"}
+{"text": "Phone No.", "label": "phone"}
+{"text": "National Registration Card", "label": "nrc_id"}
+{"text": "9. ဘာကြောင့်တက်ချင်တာလဲ (Required)", "label": "unknown"}
+{"text": "2. Tel *", "label": "phone"}
+{"text": "6. National Registration Card *", "label": "nrc_id"}
+{"text": "9. သင်၏အသက် (Please fill accurately)", "label": "age"}
+{"text": "အဖနာမည်", "label": "father_name_mm"}
+{"text": "4. Email (Valid) (မဖြစ်မနေဖြည့်ရန်)", "label": "email"}
+{"text": "1. Email Address (အီးမေးလ်) (Please fill accurately)", "label": "email"}
+{"text": "သင်၏အသက်", "label": "age"}
+{"text": "ဖခင်အမည် (အင်္ဂလိပ်လို)", "label": "father_name_en"}
+{"text": "5. Expectations from this training (Please fill accurately)", "label": "unknown"}
+{"text": "2. Your Email *", "label": "email"}
+{"text": "ဖခင်အမည် (မြန်မာလို)", "label": "father_name_mm"}
+{"text": "Job Role", "label": "position"}
+{"text": "ကျား/မ (Gender)", "label": "gender"}
+{"text": "လက်ရှိနေရပ်လိပ်စာ", "label": "address"}
+{"text": "1. Contact Number", "label": "phone"}
+{"text": "ဝန်ထမ်းနံပါတ်", "label": "nrc_id"}
+{"text": "Contact Number", "label": "phone"}
+{"text": "7. သင်၏အမည် (Required)", "label": "full_name_mm"}
+{"text": "Email (Valid)", "label": "email"}
+{"text": "2. Company Name (Required)", "label": "organization"}
+{"text": "9. ဝန်ထမ်းနံပါတ် (မဖြစ်မနေဖြည့်ရန်)", "label": "nrc_id"}
+{"text": "6. အရေးပေါ်ဆက်သွယ်ရန်သူ (မဖြစ်မနေဖြည့်ရန်)", "label": "unknown"}
+{"text": "ဖုန်းနံပါတ်", "label": "phone"}
+{"text": "2. အမည် (Required)", "label": "full_name_mm"}
+{"text": "Date of Birth", "label": "dob"}
+{"text": "Viber Phone", "label": "phone"}
+{"text": "အီးမေးလ်", "label": "email"}
+{"text": "2. Sex (Required)", "label": "gender"}
+{"text": "ရာထူး", "label": "position"}
+{"text": "6. Mother's Full Name *", "label": "mother_name_en"}
+{"text": "Emergency Contact Phone", "label": "unknown"}
+{"text": "1. အမေနာမည် (English)", "label": "mother_name_en"}
+{"text": "1. သင်တန်းသားအမည်", "label": "full_name_mm"}
+{"text": "3. Contact Email (Required)", "label": "email"}
+{"text": "Mobile No.", "label": "phone"}
+{"text": "Date of Birth (မွေးသက္ကရာဇ်)", "label": "dob"}
+{"text": "အသက် (နှစ်)", "label": "age"}
+{"text": "Mother's Full Name", "label": "mother_name_en"}
+{"text": "Age in Years", "label": "age"}
+{"text": "5. Occupation", "label": "position"}
+{"text": "6. အကြံပြုချက်များ (Please fill accurately)", "label": "unknown"}
+{"text": "3. Supervisor Name *", "label": "unknown"}
+{"text": "1. Father's Name *", "label": "father_name_en"}
+{"text": "4. အတွေ့အကြုံ *", "label": "unknown"}
+{"text": "5. အမည်ရင်း (Please fill accurately)", "label": "full_name_mm"}
+{"text": "National ID", "label": "nrc_id"}
+{"text": "9. ဖုန်း (မဖြစ်မနေဖြည့်ရန်)", "label": "phone"}
+{"text": "နာမည် (Eng)", "label": "full_name_en"}
+{"text": "9. လျှောက်ထားသူအမည် (Please fill accurately)", "label": "full_name_mm"}
+{"text": "မိခင်အမည်အပြည့်အစုံ", "label": "mother_name_mm"}
+{"text": "3. Current Age (မဖြစ်မနေဖြည့်ရန်)", "label": "age"}
+{"text": "ID Number", "label": "nrc_id"}
+{"text": "အမည်ရင်း", "label": "full_name_mm"}
+{"text": "Sex", "label": "gender"}
+{"text": "4. ဖခင်အမည် (အင်္ဂလိပ်လို) (မဖြစ်မနေဖြည့်ရန်)", "label": "father_name_en"}
+{"text": "Expectations from this training", "label": "unknown"}
+{"text": "8. Job Role (မဖြစ်မနေဖြည့်ရန်)", "label": "position"}
+{"text": "အမည် (အင်္ဂလိပ်စာလုံးဖြင့်)", "label": "full_name_en"}
+{"text": "Your Email", "label": "email"}
+{"text": "2. Date of Birth (DD/MM/YYYY) *", "label": "dob"}
+{"text": "Your Age", "label": "age"}
+{"text": "5. Name (Myanmar) (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_mm"}
+{"text": "Your Gender", "label": "gender"}
+{"text": "မိမိအမည်", "label": "full_name_mm"}
+{"text": "8. အရေးပေါ်ဆက်သွယ်ရန်ဖုန်း", "label": "unknown"}
+{"text": "7. Birthday (Required)", "label": "dob"}
+{"text": "Telephone", "label": "phone"}
+{"text": "2. Mother Name (Required)", "label": "mother_name_en"}
+{"text": "ဘာကြောင့်တက်ချင်တာလဲ", "label": "unknown"}
+{"text": "9. Born Date (Please fill accurately)", "label": "dob"}
+{"text": "အရေးပေါ်ဖုန်းနံပါတ်", "label": "unknown"}
+{"text": "4. Name of Mother (Please fill accurately)", "label": "mother_name_en"}
+{"text": "Applicant Name", "label": "full_name_en"}
+{"text": "အီးမေးလ် (Email)", "label": "email"}
+{"text": "Job Title", "label": "position"}
+{"text": "5. Viber Phone (Please fill accurately)", "label": "phone"}
+{"text": "Workplace", "label": "organization"}
+{"text": "အရေးပေါ်ဆက်သွယ်ရန်ဖုန်း", "label": "unknown"}
+{"text": "3. Phone No (မဖြစ်မနေဖြည့်ရန်)", "label": "phone"}
+{"text": "8. ဖြည့်စွက်ချက် *", "label": "unknown"}
+{"text": "5. Full Name (Capital Letters) (Please fill accurately)", "label": "full_name_en"}
+{"text": "တိုင်း / ပြည်နယ်", "label": "address"}
+{"text": "ဆက်သွယ်ရန်ဖုန်း", "label": "phone"}
+{"text": "4. Viber Number (မဖြစ်မနေဖြည့်ရန်)", "label": "phone"}
+{"text": "3. မိမိအမည် *", "label": "full_name_mm"}
+{"text": "Legal Name", "label": "full_name_en"}
+{"text": "Registered Name", "label": "full_name_en"}
+{"text": "4. Employer (မဖြစ်မနေဖြည့်ရန်)", "label": "organization"}
+{"text": "9. နာမည် (မြန်မာစာဖြင့်) (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_mm"}
+{"text": "9. Years of Experience (မဖြစ်မနေဖြည့်ရန်)", "label": "unknown"}
+{"text": "Father Name", "label": "father_name_en"}
+{"text": "အဘနာမည်", "label": "father_name_mm"}
+{"text": "Phone Number (09xxxxxxxxx)", "label": "phone"}
+{"text": "Email", "label": "email"}
+{"text": "7. မေးလ် *", "label": "email"}
+{"text": "4. Your Full Name (No Title) (မဖြစ်မနေဖြည့်ရန်)", "label": "full_name_en"}
+{"text": "Dad Name", "label": "father_name_en"}

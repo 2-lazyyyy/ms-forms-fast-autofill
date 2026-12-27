@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MS Forms Fast Autofill</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-row">
+        <h1>MS Forms Autofill</h1>
+        <span id="save-pill" class="save-pill" aria-live="polite">Saved</span>
+      </div>
+      <p class="subtitle">100% Local MM/EN Rules • Manual Submit</p>
+    </div>
+    <button type="button" id="fill-btn" class="btn-primary">
+      Fill Now
+    </button>
+  </header>
+
+  <section class="profile-bar" aria-label="Active profile">
+    <label for="profile-select" class="visually-hidden">Active profile</label>
+    <select id="profile-select" name="activeProfileId"></select>
+    <div class="profile-actions">
+      <button type="button" id="new-profile-btn" class="btn-icon" title="New profile" aria-label="Create new profile">+ New</button>
+      <button type="button" id="rename-profile-btn" class="btn-icon" title="Rename profile" aria-label="Rename active profile">Rename</button>
+      <button type="button" id="delete-profile-btn" class="btn-icon btn-icon-danger" title="Delete profile" aria-label="Delete active profile">Delete</button>
+    </div>
+  </section>
+
+  <div id="status-banner" class="status-banner" role="status" aria-live="polite">
+    Shortcut: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> on any open Microsoft Form.
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="Extension sections">
+    <button
+      type="button"
+      id="tab-rules"
+      class="tab-btn"
+      role="tab"
+      aria-selected="true"
+      aria-controls="panel-rules"
+      tabindex="0"
+    >
+      Rules <span id="rules-count-badge" class="count-badge">0/0</span>
+    </button>
+    <button
+      type="button"
+      id="tab-settings"
+      class="tab-btn"
+      role="tab"
+      aria-selected="false"
+      aria-controls="panel-settings"
+      tabindex="-1"
+    >
+      Settings &amp; Backup
+    </button>
+  </div>
+
+  <main>
+    <section id="panel-rules" role="tabpanel" aria-labelledby="tab-rules" class="tab-panel">
+      <search class="rules-toolbar">
+        <div class="toolbar-search-row">
+          <label for="rule-search" class="visually-hidden">Search rules</label>
+          <input
+            type="search"
+            id="rule-search"
+            placeholder="Search rules, answers, or keywords..."
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="none"
+            spellcheck="false"
+          >
+        </div>
+        <div class="toolbar-filter-row">
+          <div class="toolbar-left-chips">
+            <button
+              type="button"
+              id="filter-ready-btn"
+              class="btn-chip"
+              aria-pressed="false"
+              title="Show only rules with an answer value"
+            >Ready only</button>
+            <button
+              type="button"
+              id="toggle-keywords-btn"
+              class="btn-chip"
+              aria-pressed="true"
+              title="Temporarily disable keyword matching to test the Local ML Model"
+            >Keywords: ON</button>
+          </div>
+          <button
+            type="button"
+            id="toggle-all-btn"
+            class="btn-chip"
+            title="Expand or collapse all rules"
+          >Expand all</button>
+        </div>
+      </search>
+
+      <div id="profile-list" class="profile-list"></div>
+      <div id="empty-rules-state" class="empty-state" hidden>
+        No matching rules found. Clear the search filter or add a new rule.
+      </div>
+
+      <div class="sticky-add-bar">
+        <button type="button" id="add-field-btn" class="btn-secondary btn-full">
+          + Add Field Rule
+        </button>
+      </div>
+    </section>
+
+    <section id="panel-settings" role="tabpanel" aria-labelledby="tab-settings" class="tab-panel" hidden>
+      <fieldset class="card">
+        <legend>Autofill Behavior</legend>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="auto-fill-on-load" name="autoFillOnLoad">
+          <label for="auto-fill-on-load">Auto-fill automatically when a Microsoft Form opens</label>
+        </div>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="overwrite-existing" name="overwriteExisting">
+          <label for="overwrite-existing">Overwrite fields that already have text/selection</label>
+        </div>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="use-keyword-rules" name="useKeywordRules">
+          <label for="use-keyword-rules">Enable Match Keywords (uncheck to test ML Model only)</label>
+        </div>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="use-local-model" name="useLocalModel">
+          <label for="use-local-model">Use Local MM/EN ML Model fallback when keywords don't match (100% offline)</label>
+        </div>
+
+        <p class="hint">
+          Parenthetical notes like <code>(ဦး၊ဒေါ်၊ကို၊မ)</code> are ignored during matching so core keywords such as <strong>နာမည်</strong> or <strong>အမည်</strong> always match.
+        </p>
+      </fieldset>
+
+      <fieldset class="card">
+        <legend>Backup &amp; Restore (JSON)</legend>
+        <p class="hint section-hint">
+          Export all profiles &amp; rules to a JSON file, or import from a previous backup.
+        </p>
+        <div class="btn-grid">
+          <button type="button" id="export-json-btn" class="btn-secondary">Export JSON</button>
+          <button type="button" id="import-json-btn" class="btn-secondary">Import JSON</button>
+        </div>
+        <input type="file" id="import-file-input" accept=".json,application/json" hidden>
+      </fieldset>
+
+      <fieldset class="card">
+        <legend>Reset &amp; Shortcut</legend>
+        <p class="hint section-hint">
+          Keyboard shortcut: <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> (customize in <code>chrome://extensions/shortcuts</code>).
+        </p>
+        <button type="button" id="reset-defaults-btn" class="btn-danger-outline btn-full">
+          Reset Active Profile Rules to Defaults
+        </button>
+      </fieldset>
+    </section>
+  </main>
+
+  <dialog id="app-dialog" aria-labelledby="dialog-title">
+    <form id="dialog-form" method="dialog">
+      <h2 id="dialog-title" class="dialog-title">Profile</h2>
+      <p id="dialog-message" class="dialog-message" hidden></p>
+
+      <div id="dialog-input-group" class="dialog-field">
+        <label for="dialog-input">Profile Name</label>
+        <input type="text" id="dialog-input" autocomplete="off" placeholder="e.g. Work Registration">
+      </div>
+
+      <div id="dialog-clone-group" class="checkbox-row" hidden>
+        <input type="checkbox" id="dialog-clone-check" checked>
+        <label for="dialog-clone-check">Copy rules from current profile</label>
+      </div>
+
+      <div class="dialog-actions">
+        <button type="button" id="dialog-cancel-btn" class="btn-ghost">Cancel</button>
+        <button type="submit" id="dialog-confirm-btn" class="btn-primary">Confirm</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="../shared/defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
